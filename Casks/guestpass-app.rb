@@ -7,7 +7,7 @@ cask "guestpass-app" do
   desc "Menu-bar companion for turning any machine into a scoped MCP server"
   homepage "https://guest.tenuo.ai"
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Guestpass.app"
 end
