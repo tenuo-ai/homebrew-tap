@@ -1,6 +1,6 @@
 cask "guestpass-app" do
-  version "0.1.14"
-  sha256 "d58ec9d1bbf4e7eb73a063b45ddad54567c3ea173c2d248da188ce73621d5a65"
+  version "0.1.15"
+  sha256 "7e43e206eff7d42a84b7942e5a904813875dfdfaf5e77a6c4908a6bcfe4f3cf1"
 
   url "https://github.com/tenuo-ai/guestpass/releases/download/v#{version}/Guestpass-v#{version}-universal.dmg"
   name "Guestpass"
